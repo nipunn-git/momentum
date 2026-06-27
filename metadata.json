@@ -1,0 +1,6 @@
+{
+  "name": "Momentum AI",
+  "description": "An AI-powered productivity web application with task management, progress tracking, and a smart chat assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

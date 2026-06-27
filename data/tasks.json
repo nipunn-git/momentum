@@ -1,0 +1,52 @@
+[
+  {
+    "id": "welcome-task-1",
+    "username": "alex",
+    "title": "Explore your Premium Dashboard 🚀",
+    "description": "Complete your first task and watch your animated productivity score soar!",
+    "deadline": "2026-06-27",
+    "completed": false,
+    "createdAt": "2026-06-27T13:06:22.890Z",
+    "priority": "high",
+    "category": "Work",
+    "duration": "15m",
+    "subtasks": [
+      {
+        "id": "sub-1-1",
+        "title": "Complete this setup guide",
+        "completed": true
+      },
+      {
+        "id": "sub-1-2",
+        "title": "Check out the priority panel",
+        "completed": false
+      }
+    ]
+  },
+  {
+    "id": "welcome-task-2",
+    "username": "alex",
+    "title": "Ask the AI Assistant for coaching 💡",
+    "description": "Click on 'AI Assistant' in the sidebar to ask for schedule prioritization or subtask suggestions.",
+    "deadline": "2026-06-28",
+    "completed": false,
+    "createdAt": "2026-06-27T13:06:22.890Z",
+    "priority": "medium",
+    "category": "Learn",
+    "duration": "30m",
+    "subtasks": []
+  },
+  {
+    "id": "welcome-task-3",
+    "username": "alex",
+    "title": "Master deep focus sessions 🔮",
+    "description": "Create a new task with 'High' priority and tag it with 'Personal' category.",
+    "deadline": "2026-06-29",
+    "completed": false,
+    "createdAt": "2026-06-27T13:06:22.890Z",
+    "priority": "low",
+    "category": "Personal",
+    "duration": "1h",
+    "subtasks": []
+  }
+]
